@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AgentShield-MCP — Defensive AI Agent &amp; MCP Tool-Use Static Security Analyzer</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<main>
+  <h1>AgentShield-MCP v1.0.0</h1>
+  <p class="lead">Zero-dependency MIT defensive static security analyzer, OASIS SARIF 2.1.0 CI linter, and Streamable-HTTP MCP server for hardening AI agents, tool handlers, and Model Context Protocol servers.</p>
+  <section class="card">
+    <h2>Live Defensive AI Security Endpoints</h2>
+    <ul>
+      <li><strong>Health:</strong> <code>GET https://agentshield-mcp.pages.dev/health</code></li>
+      <li><strong>Server Card:</strong> <code>GET https://agentshield-mcp.pages.dev/.well-known/mcp/server-card.json</code></li>
+      <li><strong>MCP JSON-RPC 2.0:</strong> <code>POST https://agentshield-mcp.pages.dev/mcp</code> (<code>audit_agent_tool_code</code>, <code>generate_agentshield_sarif</code>, <code>list_agentshield_rules</code>)</li>
+      <li><strong>Public MIT Repository:</strong> <code>https://github.com/duongynhi000006-tech/agentshield-mcp</code></li>
+    </ul>
+  </section>
+  <section class="card">
+    <h2>16 Defensive AI Agent &amp; MCP Rules (AS-01..AS-16)</h2>
+    <p>Strictly defensive detection for unsanitized LLM shell execution, tool-metadata poisoning markers, dynamic code execution sinks, agent HTTP SSRF, filesystem path traversal, raw environment forwarding, missing human-in-the-loop confirmation gates on destructive tools, wildcard MCP auto-approval, system-prompt concatenation of untrusted text, permissive tool schemas, missing HTTP 413 payload caps, and unbounded autonomous loops. Zero external dependencies, zero outbound calls, zero user code retention.</p>
+  </section>
+</main>
+</body>
+</html>

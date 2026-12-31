@@ -1,0 +1,23 @@
+{
+  "schema": "https://modelcontextprotocol.io/schemas/server-card/2025-11-25",
+  "name": "agentshield-mcp",
+  "title": "AgentShield-MCP — Defensive AI Agent & MCP Tool-Use Static Security Analyzer",
+  "version": "1.0.0",
+  "license": "MIT",
+  "ecosystem": "ai-agent-security",
+  "endpoint": "https://agentshield-mcp.pages.dev/mcp",
+  "healthEndpoint": "https://agentshield-mcp.pages.dev/health",
+  "repository": "https://github.com/duongynhi000006-tech/agentshield-mcp",
+  "protocolVersion": "2025-03-26",
+  "rulesCount": 16,
+  "tools": [
+    "audit_agent_tool_code",
+    "generate_agentshield_sarif",
+    "list_agentshield_rules"
+  ],
+  "privacy": {
+    "outboundNetworkCalls": 0,
+    "codeRetention": "none",
+    "zeroSecrets": true
+  }
+}
